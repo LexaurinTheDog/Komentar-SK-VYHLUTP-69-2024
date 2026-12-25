@@ -49,7 +49,7 @@ Prehľad hlavných číselných hodnôt vyhlášky:
 |---|---|---|
 | § 9 ods. 4 | garáže a parkovanie vozidiel mimo územia pre bývanie | nad 3,5 t |
 | § 9 ods. 5 | výsadba na odstavných a parkovacích plochách | 1 strom (obvod kmeňa ≥ 30 cm) na 4 stojiská |
-| § 12 ods. 2 písm. a) | materské školy, jasle, detské ihriská | najviac 400 m (optimálne) |
+| § 12 ods. 2 písm. a) | zariadenia starostlivosti o deti do troch rokov, materské školy, ihriská pre deti a mládež | najviac 400 m (optimálne) |
 | § 12 ods. 2 písm. b) | základné školy, zdravotné strediská, ihriská pre dospelých | najviac 700 m (optimálne) |
 | § 12 ods. 2 písm. c), d), ods. 3 | zastávky verejnej dopravy, obchod a služby | najviac 500 m |
 | § 12 ods. 2 písm. e) | verejný priestor ≥ 1 500 m2 / park ≥ 5 000 m2 | 500 m / 800 m |
